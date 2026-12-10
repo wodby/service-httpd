@@ -7,8 +7,8 @@ guidance: GUIDANCE.md
 
 options:
 - version: '2.4'
-  tag: 2.4-r7
-  digest: sha256:fa83591974b8288c4c5a7c460d6398f4b0cff7f5eda260a3a04e31bd4e94227a
+  tag: 2.4-r8
+  digest: sha256:b34c0c0f7b82a5d6166458dcbdebc04b08d8e9309d8a8b7e4a0a5405a8cc03c2
   default: true
 endpoints:
 - name: http
